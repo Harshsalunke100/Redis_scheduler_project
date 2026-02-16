@@ -1,0 +1,25 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Django local runtime files
+db.sqlite3
+*.sqlite3
+
+# Celery local scheduler state
+celerybeat-schedule
+
+# Tooling and test caches
+.pytest_cache/
+.mypy_cache/
+
+# Environment and OS/editor files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
